@@ -1,0 +1,13 @@
+{
+  "build": {
+    "preview": {
+      "node": "22.14.0",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EAS_NO_FROZEN_LOCKFILE": "1"
+      }
+    }
+  }
+}
