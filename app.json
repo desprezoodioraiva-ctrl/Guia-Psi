@@ -4,8 +4,18 @@
     "slug": "guia-psi",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./Cheshire.png",
+    "splash": {
+      "image": "./Cheshire.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#12121C"
+    },
     "android": {
-      "package": "com.olhos.guiapsi"
+      "package": "com.olhos.guiapsi",
+      "adaptiveIcon": {
+        "foregroundImage": "./Cheshire.png",
+        "backgroundColor": "#12121C"
+      }
     },
     "extra": {
       "eas": {
