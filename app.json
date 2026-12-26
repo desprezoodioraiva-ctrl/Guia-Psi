@@ -6,6 +6,11 @@
     "orientation": "portrait",
     "android": {
       "package": "com.olhos.guiapsi"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0168a584-a73c-4882-9c22-066a3912bed9"
+      }
     }
   }
 }
