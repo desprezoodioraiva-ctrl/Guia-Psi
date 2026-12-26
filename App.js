@@ -56,15 +56,16 @@ const PORTAIS = [
     subtitulo: 'Pasta compartilhada de estudo',
     tag: 'Drive',
     cor: '#9B5DE5',
-    url: 'https://' + 'drive.' + 'https://google.com',
+    url: 'https://drive.google.com/drive/mobile/folders/1ALuRj9GiDtQoq1obziswyJ5Us3omuMJE?usp=sharing',
   },
-  {
+    {
     titulo: 'Acervo Psicanálise — Drive 2',
     subtitulo: 'Segunda pasta de materiais',
     tag: 'Drive',
     cor: '#00BBF9',
-    url: 'https://' + 'drive.' + 'https://google.com',
+    url: 'https://drive.google.com/drive/mobile/folders/1ut2bwepY1eZJLv-IUKzXjpyFrdvDlO-S',
   },
+
   {
     titulo: 'LT Psicologia',
     subtitulo: 'Cartilhas de bem-estar gratuitas',
