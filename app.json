@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Guia Psi",
+    "slug": "guia-psi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.olhos.guiapsi"
+    }
+  }
+}
