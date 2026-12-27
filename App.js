@@ -42,7 +42,7 @@ const PORTAIS = [
     subtitulo: 'Títulos em PDF e EPUB',
     tag: 'Digital',
     cor: '#A8DADC',
-    url: 'https://bdebooks.com',
+    url: 'https://bdebooks.com/pt/',
   },
   {
     titulo: 'WeLib',
